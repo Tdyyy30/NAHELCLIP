@@ -95,6 +95,17 @@
       "provenance": "Skrip orisinal Nahelclip.",
       "bytes": 1577,
       "sha256": "275fbf7739aa7fae1787fa2cf904149a487523aed20fa9bcd6a31e4618c4c6f4"
+    },
+    {
+      "id": "nahelclip-watermark",
+      "path": "assets/brand/nahelclip-watermark.png",
+      "type": "overlay",
+      "description": "Watermark transparan bertuliskan NAHELclip untuk klip vertikal; teks putih dengan tepi gelap.",
+      "provenance": "Wordmark Nahelclip; tipografi Open Sans Bold dan Semibold Italic dirasterisasi, tanpa berkas font, wajah, suara, atau footage.",
+      "width": 172,
+      "height": 41,
+      "bytes": 10618,
+      "sha256": "f60d784c6634b3312826c30aa17f122ed0d5be9eca15723e7e15e98de4c4f8e4"
     }
   ]
 }
