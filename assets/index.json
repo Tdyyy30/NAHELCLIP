@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "collection": "Nahelclip",
+  "reuse_policy": "Repo first. Hanya tambahkan aset baru yang izin pakai dan izin redistribusinya jelas. Aset eksternal perlu sumber dan keterangan lisensi.",
+  "assets": [
+    {
+      "id": "warung-pixel",
+      "path": "assets/visual/warung-gorengan/warung-pixel.mp4",
+      "type": "video",
+      "description": "Adegan warung gorengan siap pakai tanpa audio.",
+      "provenance": "Gambar pixel orisinal, dibuat prosedural untuk Nahelclip. Versi publik memakai avatar fiktif, tanpa footage/foto sumber.",
+      "width": 432,
+      "height": 768,
+      "fps": 30,
+      "duration_s": 3.1,
+      "bytes": 70584,
+      "sha256": "bab3f4f3048e7db6fb1d369f80c6d1da5d03c6db3986f352aa767363a1a65c88"
+    },
+    {
+      "id": "preview",
+      "path": "assets/visual/warung-gorengan/preview.png",
+      "type": "image",
+      "description": "Frame saat struk menunjukkan BAYAR 1.",
+      "provenance": "Gambar pixel orisinal, dibuat prosedural untuk Nahelclip. Versi publik memakai avatar fiktif, tanpa footage/foto sumber.",
+      "bytes": 8795,
+      "sha256": "e52def237b0c86062af8b1ac55f65ed7866ee82e6557c67f8e3107d33c88b19a"
+    },
+    {
+      "id": "latar-warung",
+      "path": "assets/visual/warung-gorengan/latar-warung.png",
+      "type": "image",
+      "description": "Latar warung tanpa tokoh atau meja depan.",
+      "provenance": "Gambar pixel orisinal, dibuat prosedural untuk Nahelclip. Versi publik memakai avatar fiktif, tanpa footage/foto sumber.",
+      "bytes": 6168,
+      "sha256": "33f7c98309d95b7ee4eb97c5a84cae994be9c30c5fecc8d060f69ac5c18778ca"
+    },
+    {
+      "id": "gorengan-sprites",
+      "path": "assets/visual/warung-gorengan/gorengan-sprites.png",
+      "type": "sprites",
+      "description": "Tiga bentuk gorengan pada lembar transparan.",
+      "provenance": "Gambar pixel orisinal, dibuat prosedural untuk Nahelclip. Versi publik memakai avatar fiktif, tanpa footage/foto sumber.",
+      "bytes": 1113,
+      "sha256": "73edd1d344780f6512f94ad0392f10d20aa4e9677faa877918ee496408ca6a6a"
+    },
+    {
+      "id": "render",
+      "path": "assets/visual/warung-gorengan/render.py",
+      "type": "generator",
+      "description": "Renderer: ekspor MP4/PNG 216–1080 px, kepala opsional hanya di perangkat lokal.",
+      "provenance": "Gambar pixel orisinal, dibuat prosedural untuk Nahelclip. Versi publik memakai avatar fiktif, tanpa footage/foto sumber.",
+      "bytes": 12401,
+      "sha256": "9b1a5b956e0fcaa05267f1b4dc323ec5cda83ea1b8fa45218d4c8e25538bdaad"
+    },
+    {
+      "id": "total-bayar-rp0",
+      "path": "assets/visual/overlays/total-bayar-rp0.png",
+      "type": "overlay",
+      "description": "Kartu nominal berlapis transparansi; letakkan di luar area wajah.",
+      "provenance": "Kartu teks orisinal; tipografi dirasterisasi dengan DejaVu Sans Bold, tidak menyertakan berkas font.",
+      "bytes": 6227,
+      "sha256": "88a8010b99ad49329913093f85c50045e83d29680e7aaab751d2feb98981bc88"
+    },
+    {
+      "id": "kasir-cekrek",
+      "path": "assets/sfx/kasir-cekrek.wav",
+      "type": "sfx",
+      "description": "Klik mekanis saat struk tampil.",
+      "provenance": "Foley sintetis orisinal, tanpa sampel atau melodi pihak ketiga.",
+      "sample_rate": 48000,
+      "channels": 1,
+      "bit_depth": 16,
+      "duration_s": 0.38,
+      "bytes": 36524,
+      "sha256": "8e4ac9b2e05af21d44bbe859be7fe181d58cebd0917eca8eb98847336030302e"
+    },
+    {
+      "id": "bonk-kayu",
+      "path": "assets/sfx/bonk-kayu.wav",
+      "type": "sfx",
+      "description": "Benturan kayu pendek untuk punchline.",
+      "provenance": "Foley sintetis orisinal, tanpa sampel atau melodi pihak ketiga.",
+      "sample_rate": 48000,
+      "channels": 1,
+      "bit_depth": 16,
+      "duration_s": 0.31,
+      "bytes": 29804,
+      "sha256": "ad9fb263f9ba376b872f62bbaee2eef9b3eb09f6df62f3a281d943718dba736a"
+    },
+    {
+      "id": "generate-sfx",
+      "path": "assets/sfx/generate.py",
+      "type": "generator",
+      "description": "Generator deterministik untuk kedua WAV.",
+      "provenance": "Skrip orisinal Nahelclip.",
+      "bytes": 1577,
+      "sha256": "275fbf7739aa7fae1787fa2cf904149a487523aed20fa9bcd6a31e4618c4c6f4"
+    }
+  ]
+}
