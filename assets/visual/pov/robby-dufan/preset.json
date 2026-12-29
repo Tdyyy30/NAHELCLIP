@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "robby-dufan-pov",
+  "style": "POV Meme",
+  "canvas": {
+    "width": 1080,
+    "height": 1080,
+    "frame_rate": 30
+  },
+  "title": {
+    "lines": [
+      "POV: lo ikut-ikutan naik biar",
+      "nggak dibilang takut sama temen"
+    ],
+    "panel": {
+      "x": 0,
+      "y": 0,
+      "width": 1080,
+      "height": 300,
+      "color": "#ffffff"
+    },
+    "font_family": "Liberation Serif",
+    "font_weight": "bold",
+    "font_size_px": 69,
+    "line_pitch_px": 80,
+    "anchor": "middle-center",
+    "fill": "#ffffff",
+    "stroke": "#151515",
+    "stroke_width_px": 4
+  },
+  "overlay": {
+    "path": "assets/visual/pov/robby-dufan/overlay.png",
+    "x": 0,
+    "y": 0,
+    "contains_watermark": true,
+    "watermark_source": "assets/brand/nahelclip-watermark.png",
+    "watermark_top_left_px": [
+      180,
+      974
+    ]
+  },
+  "picture": {
+    "source_crop": {
+      "x": 0,
+      "y": 214,
+      "width": 1080,
+      "height": 780
+    },
+    "destination": {
+      "x": 0,
+      "y": 300,
+      "width": 1080,
+      "height": 780
+    }
+  },
+  "closing": {
+    "source_edit_only": true,
+    "picture_fade_to_black": {
+      "start_s": 33.733333,
+      "duration_s": 0.5
+    },
+    "title_fade_to_black": {
+      "start_s": 34.233333,
+      "duration_s": 1.25
+    },
+    "sfx": {
+      "cue": "Setelah dialog terakhir 'Lagi?!'",
+      "approx_start_s": 34.42,
+      "source_page": "https://www.myinstants.com/en/instant/get-out-meme-91882/",
+      "name": "Get Out Meme",
+      "file_in_repository": false,
+      "redistribution": "Belum terverifikasi; tautan referensi saja."
+    }
+  },
+  "usage": [
+    "Letakkan overlay.png di atas footage pada koordinat (0, 0) dalam kanvas persegi 1080 px. Area di luar panel judul dan watermark transparan.",
+    "Tidak perlu menambah watermark kedua. Ukuran crop dan waktu penutup di atas khusus versi Dufan; sesuaikan untuk footage baru.",
+    "Untuk mengganti judul, gunakan teks dan pengaturan panel di preset ini untuk membuat overlay baru. File footage, audio soundboard dan font tidak disertakan."
+  ]
+}

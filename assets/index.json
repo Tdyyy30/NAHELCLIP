@@ -106,6 +106,38 @@
       "height": 41,
       "bytes": 10618,
       "sha256": "f60d784c6634b3312826c30aa17f122ed0d5be9eca15723e7e15e98de4c4f8e4"
+    },
+    {
+      "id": "robby-dufan-pov-overlay",
+      "path": "assets/visual/pov/robby-dufan/overlay.png",
+      "type": "overlay",
+      "description": "Panel judul POV wahana dan watermark pada satu lapisan transparan 1:1; PNG persis yang dipakai di versi final.",
+      "tags": [
+        "pov",
+        "wahana",
+        "judul",
+        "overlay"
+      ],
+      "provenance": "Panel teks Nahelclip dengan judul pilihan pengguna dan watermark dari katalog. Tanpa footage atau audio.",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 97962,
+      "sha256": "0c303a4b3b441cb64aec0a8e6a36d910b21c923f534d1ca26b48067f1390d506"
+    },
+    {
+      "id": "robby-dufan-pov-preset",
+      "path": "assets/visual/pov/robby-dufan/preset.json",
+      "type": "preset",
+      "description": "Pengaturan yang bisa diedit untuk judul, crop, watermark, dan penutup POV Robby di Dufan. Soundboard hanya tautan referensi.",
+      "tags": [
+        "pov",
+        "wahana",
+        "judul",
+        "preset"
+      ],
+      "provenance": "Pengaturan render Nahelclip untuk overlay final dan catatan reuse. Tidak menyertakan file audio eksternal.",
+      "bytes": 2088,
+      "sha256": "e45ac80eeb28af812d99ad79c353e6132644ebc0e91ae506f98b09093ab1784b"
     }
   ]
 }
